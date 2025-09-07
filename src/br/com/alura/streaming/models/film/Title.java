@@ -65,7 +65,7 @@ public class Title implements Comparable<Title>{
     }
 
     public void displaysTheTechnicalSheet(){
-        System.out.println("nome do filme: " + nameFilm);
+        System.out.println("nome do filmee: " + nameFilm);
         System.out.println("Ano de lançamento " + yearRelease);
     }
 
